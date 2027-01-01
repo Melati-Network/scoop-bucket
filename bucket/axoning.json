@@ -1,12 +1,12 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "axoning — Repo-to-AXON Migration, Audit & Parity Verification CLI",
   "homepage": "https://github.com/Melati-Network/axoning",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Melati-Network/axoning/releases/download/v2.0.0/axoning-v2.0.0-win64.zip",
-      "extract_dir": "axoning-v2.0.0-win64"
+      "url": "https://github.com/Melati-Network/axoning/releases/download/v2.1.0/axoning-v2.1.0-win64.zip",
+      "extract_dir": "axoning-v2.1.0-win64"
     }
   },
   "bin": "axoning.exe",
