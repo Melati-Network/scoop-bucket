@@ -1,0 +1,22 @@
+{
+  "version": "1.1.0",
+  "description": "AXON — AI-Native Programming Language Compiler (zero external crates)",
+  "homepage": "https://github.com/Melati-Network/axon-lang",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Melati-Network/axon-lang/releases/download/v1.1.0/axonc-v1.1.0-win64.zip",
+      "extract_dir": "axonc-v1.1.0-win64"
+    }
+  },
+  "bin": "axonc.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Melati-Network/axon-lang/releases/download/v$version/axonc-v$version-win64.zip",
+        "extract_dir": "axonc-v$version-win64"
+      }
+    }
+  }
+}
